@@ -17,4 +17,4 @@ TypeScript · Python · Next.js · React · Tailwind CSS · Supabase · FastAPI 
 ## Links
 
 - [alpaylabs.cloud](https://alpaylabs.cloud)
-- [LinkedIn](https://www.linkedin.com/in/abalpay)
+- [LinkedIn](https://www.linkedin.com/in/ahmet-alpay-23111343a/)
